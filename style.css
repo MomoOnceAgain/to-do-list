@@ -1,0 +1,99 @@
+/* Basic page styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+  margin: 0;
+  padding: 20px;
+}
+
+/* White box in the center */
+.container {
+  max-width: 450px;
+  margin: 40px auto;
+  background-color: white;
+  padding: 20px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+}
+
+h1 {
+  margin-top: 0;
+  color: #333333;
+  text-align: center;
+}
+
+p {
+  color: #666666;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Input and Add button row */
+.input-section {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+button {
+  padding: 8px 15px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+/* Task list styling */
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  background-color: #fafafa;
+  border: 1px solid #dddddd;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+li:hover {
+  background-color: #f1f1f1;
+}
+
+/* Class added when a task is clicked */
+.done {
+  text-decoration: line-through;
+  color: #888888;
+  background-color: #e9e9e9;
+}
+
+/* Red delete button */
+.delete-btn {
+  background-color: #ff4d4d;
+  padding: 5px 10px;
+  font-size: 12px;
+}
+
+.delete-btn:hover {
+  background-color: #cc0000;
+}
